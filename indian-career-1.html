@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Career – Govt Job, Result, Admit Card & Vacancy</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Baloo 2', 'sans-serif'],
+            body: ['Hind', 'sans-serif'],
+          },
+          colors: {
+            saffron: { 400: '#FF9933', 500: '#FF8C00', 600: '#E67E00' },
+            navy:    { 700: '#003580', 800: '#002060', 900: '#001440' },
+            emerald: { 400: '#22C55E', 500: '#16A34A' },
+            cream:   { 50: '#FFFDF5', 100: '#FFF8E7' },
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="indian-career-1.css" />
+</head>
+<body>
+
+<!-- ===== Tricolor Bar ===== -->
+<div class="tricolor-bar"></div>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar px-4 py-3">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#home" class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-full bg-saffron-500 flex items-center justify-center">
+        <i class="fa-solid fa-graduation-cap text-white text-lg"></i>
+      </div>
+      <span class="font-display font-800 text-xl text-white leading-tight">
+        Indian <span class="text-saffron-400">Career</span>
+      </span>
+    </a>
+
+    <!-- Desktop Links -->
+    <div class="hidden md:flex items-center gap-6">
+      <a href="#home"      class="nav-link text-sm font-semibold">Home</a>
+      <a href="#categories" class="nav-link text-sm font-semibold">Categories</a>
+      <a href="#jobs"      class="nav-link text-sm font-semibold">Latest Jobs</a>
+      <a href="#admit"     class="nav-link text-sm font-semibold">Admit Cards</a>
+      <a href="#results"   class="nav-link text-sm font-semibold">Results</a>
+      <a href="#official-links" class="nav-link text-sm font-semibold">Official Links</a>
+      <a href="#community" class="nav-link text-sm font-semibold">Community</a>
+      <a href="#contact"   class="nav-link text-sm font-semibold">Contact</a>
+    </div>
+
+    <!-- Hamburger -->
+    <button id="hamburger" class="md:hidden text-white text-2xl focus:outline-none" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden bg-navy-800 px-4 pb-4 pt-2">
+    <a href="#home"       class="block py-2 nav-link text-sm font-semibold">Home</a>
+    <a href="#categories" class="block py-2 nav-link text-sm font-semibold">Categories</a>
+    <a href="#jobs"       class="block py-2 nav-link text-sm font-semibold">Latest Jobs</a>
+    <a href="#admit"      class="block py-2 nav-link text-sm font-semibold">Admit Cards</a>
+    <a href="#results"    class="block py-2 nav-link text-sm font-semibold">Results</a>
+    <a href="#official-links" class="block py-2 nav-link text-sm font-semibold">Official Links</a>
+    <a href="#community"  class="block py-2 nav-link text-sm font-semibold">Community</a>
+    <a href="#contact"    class="block py-2 nav-link text-sm font-semibold">Contact</a>
+  </div>
+</nav>
+
+<!-- ===== Breaking News Ticker ===== -->
+<div class="ticker-wrap py-2">
+  <span class="ticker-move text-sm font-semibold text-white px-4">
+    🔔 &nbsp; SSC CGL 2025 Notification Out! &nbsp;|&nbsp;
+    🔔 &nbsp; Railway Group D Vacancy – Apply Now! &nbsp;|&nbsp;
+    🔔 &nbsp; ADRE 2025 Admit Card Download Shuru &nbsp;|&nbsp;
+    🔔 &nbsp; Army Agniveer Result Declared &nbsp;|&nbsp;
+    🔔 &nbsp; NHM Assam New Vacancy – 500 Posts &nbsp;|&nbsp;
+    🔔 &nbsp; UPSC CSE 2025 Notification Released &nbsp;|&nbsp;
+    🔔 &nbsp; Police Constable Bharti 2025 &nbsp;|&nbsp;
+    🔔 &nbsp; Bank PO Exam Date Announced &nbsp;|&nbsp;
+    🔔 &nbsp; Forest Guard Vacancy 2025 Live &nbsp;
+  </span>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero-bg py-20 px-4 relative">
+  <div class="hero-wheel"></div>
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
+    <!-- Text -->
+    <div class="flex-1 text-center md:text-left z-10">
+      <p class="text-saffron-400 font-display font-700 text-sm uppercase tracking-widest mb-2">
+        🇮🇳 Bharat Ka Govt Job Portal
+      </p>
+      <h1 class="font-display font-800 text-4xl md:text-5xl text-white leading-tight mb-4">
+        Apna <span class="text-saffron-400">Govt Job</span><br/>Yahan Dhundho!
+      </h1>
+      <p class="text-blue-200 text-lg mb-8 max-w-lg">
+        UPSC, SSC, Railway, Army, Bank, Police – sabhi government jobs ki latest vacancy,
+        admit card aur results ek jagah par.
+      </p>
+      <!-- Search Bar -->
+      <div class="search-bar flex max-w-lg mx-auto md:mx-0 mb-8">
+        <input type="text" id="search-input" placeholder="Job search karein... (e.g. SSC CGL, Railway)" />
+        <button onclick="searchJobs()"><i class="fa-solid fa-search"></i></button>
+      </div>
+      <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+        <a href="#jobs"      class="btn-primary">Latest Jobs Dekho</a>
+        <a href="#community" class="btn-outline">Join Community</a>
+      </div>
+    </div>
+
+    <!-- Stats cards -->
+    <div class="flex-1 grid grid-cols-2 gap-4 z-10 w-full max-w-sm mx-auto md:mx-0">
+      <div class="stat-card">
+        <div class="text-3xl font-display font-800 text-saffron-400">500+</div>
+        <div class="text-sm mt-1">Active Vacancies</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-3xl font-display font-800 text-emerald-400">200+</div>
+        <div class="text-sm mt-1">Admit Cards</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-3xl font-display font-800 text-saffron-400">150+</div>
+        <div class="text-sm mt-1">Results Published</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-3xl font-display font-800 text-emerald-400">10K+</div>
+        <div class="text-sm mt-1">Students Helped</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRAINING CATEGORIES ===== -->
+<section id="categories" class="py-16 px-4 bg-cream-100">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="section-title">Training <span>Categories</span></h2>
+      <div class="section-underline mx-auto"></div>
+      <p class="text-gray-600 max-w-xl mx-auto">Apni pasand ki category choose karein aur taiyaari shuru karein</p>
+    </div>
+
+    <!-- Categories Grid -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5" id="categories-grid">
+
+      <!-- UPSC -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('UPSC')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#FFF3E0">
+          <i class="fa-solid fa-landmark" style="color:#FF9933"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">UPSC</h3>
+        <p class="text-xs text-gray-500 mt-1">IAS, IPS, IFS</p>
+      </div>
+
+      <!-- SSC CGL -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('SSC')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E8F5E9">
+          <i class="fa-solid fa-file-pen" style="color:#138808"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">SSC CGL</h3>
+        <p class="text-xs text-gray-500 mt-1">CGL, CHSL, MTS</p>
+      </div>
+
+      <!-- Teacher -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Teacher')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E3F2FD">
+          <i class="fa-solid fa-chalkboard-user" style="color:#1565C0"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Teacher</h3>
+        <p class="text-xs text-gray-500 mt-1">TET, ADRE, TGT/PGT</p>
+      </div>
+
+      <!-- SSC GD -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('SSC GD')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#FCE4EC">
+          <i class="fa-solid fa-shield-halved" style="color:#C62828"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">SSC GD</h3>
+        <p class="text-xs text-gray-500 mt-1">GD Constable</p>
+      </div>
+
+      <!-- Army -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Army')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#F3E5F5">
+          <i class="fa-solid fa-star-and-crescent" style="color:#6A1B9A"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Army</h3>
+        <p class="text-xs text-gray-500 mt-1">Agniveer, GD, Clerk</p>
+      </div>
+
+      <!-- Railway -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Railway')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E0F2F1">
+          <i class="fa-solid fa-train" style="color:#00695C"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Railway</h3>
+        <p class="text-xs text-gray-500 mt-1">RRB, NTPC, Group D</p>
+      </div>
+
+      <!-- Bank -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Bank')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E8EAF6">
+          <i class="fa-solid fa-building-columns" style="color:#283593"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Bank Job</h3>
+        <p class="text-xs text-gray-500 mt-1">IBPS, SBI, RBI</p>
+      </div>
+
+      <!-- Police -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Police')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#FFF8E1">
+          <i class="fa-solid fa-user-shield" style="color:#F57F17"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Police</h3>
+        <p class="text-xs text-gray-500 mt-1">SI, Constable</p>
+      </div>
+
+      <!-- NHM -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('NHM')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E8F5E9">
+          <i class="fa-solid fa-heart-pulse" style="color:#2E7D32"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">NHM</h3>
+        <p class="text-xs text-gray-500 mt-1">Health Mission</p>
+      </div>
+
+      <!-- ADRE -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('ADRE')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#FBE9E7">
+          <i class="fa-solid fa-pen-to-square" style="color:#BF360C"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">ADRE</h3>
+        <p class="text-xs text-gray-500 mt-1">Assam Direct</p>
+      </div>
+
+      <!-- Forest -->
+      <div class="cat-card p-5 text-center fade-in cursor-pointer" onclick="filterJobs('Forest')">
+        <div class="cat-icon-wrap mx-auto mb-3" style="background:#E8F5E9">
+          <i class="fa-solid fa-tree" style="color:#1B5E20"></i>
+        </div>
+        <h3 class="font-display font-700 text-navy-800 text-base">Forest</h3>
+        <p class="text-xs text-gray-500 mt-1">Guard, Ranger</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== LATEST JOBS ===== -->
+<section id="jobs" class="py-16 px-4 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-8 gap-4">
+      <div>
+        <h2 class="section-title">Latest <span>Job Vacancies</span></h2>
+        <div class="section-underline"></div>
+      </div>
+      <!-- Filter Bar -->
+      <div class="flex gap-2 flex-wrap" id="filter-btns">
+        <button onclick="filterJobs('All')"     class="filter-btn active-filter px-3 py-1.5 rounded-full text-xs font-semibold border border-saffron-400 bg-saffron-400 text-white">All</button>
+        <button onclick="filterJobs('UPSC')"    class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-gray-300 text-gray-600">UPSC</button>
+        <button onclick="filterJobs('SSC')"     class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-gray-300 text-gray-600">SSC</button>
+        <button onclick="filterJobs('Railway')" class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-gray-300 text-gray-600">Railway</button>
+        <button onclick="filterJobs('Bank')"    class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-gray-300 text-gray-600">Bank</button>
+        <button onclick="filterJobs('Army')"    class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-gray-300 text-gray-600">Army</button>
+      </div>
+    </div>
+
+    <!-- Jobs Grid -->
+    <div class="grid md:grid-cols-2 gap-5" id="jobs-container">
+      <!-- Jobs are rendered by JS below -->
+    </div>
+    <div class="text-center mt-8">
+      <button class="btn-outline">Aur Jobs Dekho <i class="fa-solid fa-arrow-right ml-1"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMIT CARDS & RESULTS ===== -->
+<section id="admit" class="py-16 px-4 bg-cream-100">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Admit Cards -->
+      <div>
+        <h2 class="section-title">Latest <span>Admit Cards</span></h2>
+        <div class="section-underline"></div>
+        <div class="space-y-4" id="admit-container">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div id="results">
+        <h2 class="section-title">Latest <span>Results</span></h2>
+        <div class="section-underline"></div>
+        <div class="space-y-4" id="results-container">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMMUNITY / SOCIAL ===== -->
+<section id="community" class="py-16 px-4 bg-white">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="section-title">Join Our <span>Community</span></h2>
+    <div class="section-underline mx-auto"></div>
+    <p class="text-gray-600 mb-10 max-w-lg mx-auto">
+      Latest updates sabse pehle pao – WhatsApp Channel aur Telegram Group se judo!
+    </p>
+    <div class="flex flex-col sm:flex-row flex-wrap gap-5 justify-center">
+      <!-- WhatsApp Channel -->
+      <a href="https://whatsapp.com/channel/0029Vb97egnBFLgYEO80rx0b" target="_blank" rel="noopener" class="social-btn wa-btn px-8 py-4 justify-center text-xl">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <div class="text-left">
+          <div class="text-xs opacity-80">Follow Our Official</div>
+          <div>WhatsApp Channel</div>
+        </div>
+      </a>
+      <!-- WhatsApp Direct -->
+      <a href="https://wa.me/919101959641" target="_blank" rel="noopener" class="social-btn px-8 py-4 justify-center text-xl" style="background:linear-gradient(135deg,#1a8f48,#0d6b35)">
+        <i class="fa-solid fa-comment-dots text-2xl"></i>
+        <div class="text-left">
+          <div class="text-xs opacity-80">Direct Chat on</div>
+          <div>WhatsApp: 9101959641</div>
+        </div>
+      </a>
+      <!-- Telegram -->
+      <a href="https://t.me/indiancareer" target="_blank" rel="noopener" class="social-btn tg-btn px-8 py-4 justify-center text-xl">
+        <i class="fa-brands fa-telegram text-2xl"></i>
+        <div class="text-left">
+          <div class="text-xs opacity-80">Join Our</div>
+          <div>Telegram Group</div>
+        </div>
+      </a>
+    </div>
+    <p class="text-xs text-gray-400 mt-6">Free mein join karein – koi charge nahi!</p>
+  </div>
+</section>
+
+<!-- ===== OFFICIAL PORTALS ===== -->
+<section id="official-links" class="py-16 px-4 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-10">
+      <h2 class="section-title">Official <span>Government Portals</span></h2>
+      <div class="section-underline mx-auto"></div>
+      <p class="text-gray-600 max-w-xl mx-auto">Sabhi important government job websites ke direct official links – ek click mein pahuncho</p>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+      <!-- UPSC -->
+      <a href="https://upsc.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-orange-50 hover:border-orange-400 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-orange-100 text-orange-600 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-landmark"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">UPSC</p>
+          <p class="text-xs text-gray-500">upsc.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-orange-400 transition-colors"></i>
+      </a>
+
+      <!-- SSC -->
+      <a href="https://ssc.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-green-50 hover:border-green-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-green-100 text-green-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-file-pen"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">SSC</p>
+          <p class="text-xs text-gray-500">ssc.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-green-500 transition-colors"></i>
+      </a>
+
+      <!-- Railway RRB -->
+      <a href="https://indianrailways.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-teal-50 hover:border-teal-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-teal-100 text-teal-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-train"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Indian Railways</p>
+          <p class="text-xs text-gray-500">indianrailways.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-teal-500 transition-colors"></i>
+      </a>
+
+      <!-- RRB Recruitment -->
+      <a href="https://www.rrbcdg.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-cyan-50 hover:border-cyan-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-cyan-100 text-cyan-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-train-subway"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">RRB CDG</p>
+          <p class="text-xs text-gray-500">rrbcdg.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-cyan-500 transition-colors"></i>
+      </a>
+
+      <!-- Army Join Indian Army -->
+      <a href="https://joinindianarmy.nic.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-purple-50 hover:border-purple-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-purple-100 text-purple-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-star-and-crescent"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Join Indian Army</p>
+          <p class="text-xs text-gray-500">joinindianarmy.nic.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-purple-500 transition-colors"></i>
+      </a>
+
+      <!-- IBPS Bank -->
+      <a href="https://www.ibps.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-indigo-50 hover:border-indigo-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-indigo-100 text-indigo-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-building-columns"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">IBPS</p>
+          <p class="text-xs text-gray-500">ibps.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-indigo-500 transition-colors"></i>
+      </a>
+
+      <!-- SBI -->
+      <a href="https://bank.sbi/web/careers" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-blue-50 hover:border-blue-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-blue-100 text-blue-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-piggy-bank"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">SBI Careers</p>
+          <p class="text-xs text-gray-500">bank.sbi</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-blue-500 transition-colors"></i>
+      </a>
+
+      <!-- NHM -->
+      <a href="https://nhm.assam.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-emerald-50 hover:border-emerald-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-emerald-100 text-emerald-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">NHM Assam</p>
+          <p class="text-xs text-gray-500">nhm.assam.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-emerald-500 transition-colors"></i>
+      </a>
+
+      <!-- ADRE / Assam Govt -->
+      <a href="https://slrc.assam.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-red-50 hover:border-red-400 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-red-100 text-red-600 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-pen-to-square"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">SLRC / ADRE</p>
+          <p class="text-xs text-gray-500">slrc.assam.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-red-400 transition-colors"></i>
+      </a>
+
+      <!-- Assam Police -->
+      <a href="https://slprb.assam.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-yellow-50 hover:border-yellow-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-yellow-100 text-yellow-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Assam Police (SLPRB)</p>
+          <p class="text-xs text-gray-500">slprb.assam.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-yellow-500 transition-colors"></i>
+      </a>
+
+      <!-- Forest Department Assam -->
+      <a href="https://forests.assam.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-lime-50 hover:border-lime-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-lime-100 text-lime-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-tree"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Assam Forest Dept</p>
+          <p class="text-xs text-gray-500">forests.assam.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-lime-500 transition-colors"></i>
+      </a>
+
+      <!-- DEE Assam (Teacher) -->
+      <a href="https://dee.assam.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-sky-50 hover:border-sky-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-sky-100 text-sky-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-chalkboard-user"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">DEE Assam (Teacher)</p>
+          <p class="text-xs text-gray-500">dee.assam.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-sky-500 transition-colors"></i>
+      </a>
+
+      <!-- Indian Career WhatsApp Channel -->
+      <a href="https://whatsapp.com/channel/0029Vb97egnBFLgYEO80rx0b" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-green-50 hover:border-green-400 hover:shadow-md transition-all col-span-2 sm:col-span-1">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-green-100 text-green-600 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Indian Career Channel</p>
+          <p class="text-xs text-gray-500">WhatsApp Channel</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-green-400 transition-colors"></i>
+      </a>
+
+      <!-- Sarkari Result -->
+      <a href="https://www.sarkariresult.com" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-orange-50 hover:border-orange-400 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-orange-100 text-orange-600 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">Sarkari Result</p>
+          <p class="text-xs text-gray-500">sarkariresult.com</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-orange-400 transition-colors"></i>
+      </a>
+
+      <!-- NCS (National Career Service) -->
+      <a href="https://www.ncs.gov.in" target="_blank" rel="noopener"
+         class="official-card group flex items-center gap-3 p-4 rounded-xl border-2 border-transparent bg-violet-50 hover:border-violet-500 hover:shadow-md transition-all">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0 bg-violet-100 text-violet-700 text-xl group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-briefcase"></i>
+        </div>
+        <div>
+          <p class="font-display font-700 text-navy-800 text-sm leading-tight">NCS Portal</p>
+          <p class="text-xs text-gray-500">ncs.gov.in</p>
+        </div>
+        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400 ml-auto group-hover:text-violet-500 transition-colors"></i>
+      </a>
+
+    </div><!-- end grid -->
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-16 px-4 bg-cream-100">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <!-- Icon Block -->
+    <div class="flex-shrink-0 w-52 h-52 rounded-full bg-navy-800 flex flex-col items-center justify-center shadow-xl">
+      <i class="fa-solid fa-graduation-cap text-saffron-400 text-6xl mb-2"></i>
+      <span class="font-display font-800 text-white text-xl">Indian Career</span>
+    </div>
+    <!-- Text -->
+    <div>
+      <h2 class="section-title">Hamare <span>Baare Mein</span></h2>
+      <div class="section-underline"></div>
+      <p class="text-gray-700 text-base leading-relaxed mb-4">
+        <strong>Indian Career</strong> ek trusted govt job portal hai jo Assam aur pure Bharat ke
+        students ko government jobs ki latest vacancy, admit card aur results ki sahi information
+        deta hai. Hamar goal hai ki koi bhi student kisi bhi job opportunity se peeche na rahe.
+      </p>
+      <p class="text-gray-700 text-base leading-relaxed mb-5">
+        UPSC se lekar SSC, Railway, Army, Bank, Police, NHM, ADRE aur Forest tak – sab kuch
+        ek hi jagah milega – bilkul free mein.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <div class="flex items-center gap-2 text-sm text-gray-700">
+          <i class="fa-solid fa-map-marker-alt text-saffron-400"></i>
+          No 2 Saragaon, Po: Hanchara, Dist: Chirang
+        </div>
+        <div class="flex items-center gap-2 text-sm text-gray-700">
+          <i class="fa-solid fa-phone text-saffron-400"></i>
+          9101959641
+        </div>
+        <div class="flex items-center gap-2 text-sm text-gray-700">
+          <i class="fa-solid fa-envelope text-saffron-400"></i>
+          pm5561847@gmail.com
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-16 px-4 bg-navy-800">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-8">
+      <h2 class="font-display font-800 text-3xl text-white">
+        Humse <span class="text-saffron-400">Sampark Karein</span>
+      </h2>
+      <div class="section-underline mx-auto mt-2"></div>
+      <p class="text-blue-200 text-sm mt-2">Koi sawaal? Hum 24 ghante mein reply karenge.</p>
+    </div>
+
+    <!-- Web3Forms -->
+    <form id="contact-form" class="bg-white rounded-2xl p-8 shadow-xl space-y-5">
+      <!-- Web3Forms Access Key -->
+      <input type="hidden" name="access_key" value="xxxx-xxxx-xxxx" />
+      <input type="hidden" name="subject" value="Indian Career – New Contact Form Message" />
+      <input type="hidden" name="from_name" value="Indian Career Website" />
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-1">Aapka Naam *</label>
+          <input type="text" name="name" required class="contact-input" placeholder="Full name likhein" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-1">Phone Number *</label>
+          <input type="tel" name="phone" required class="contact-input" placeholder="10-digit mobile number" />
+        </div>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Email Address</label>
+        <input type="email" name="email" class="contact-input" placeholder="aapki@email.com" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Category / Job</label>
+        <select name="category" class="contact-input">
+          <option value="">Category chunein</option>
+          <option>UPSC</option><option>SSC CGL</option><option>SSC GD</option>
+          <option>Teacher / ADRE</option><option>Army / Defence</option>
+          <option>Railway</option><option>Bank Job</option>
+          <option>Police</option><option>NHM</option><option>Forest</option><option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Aapka Sawaal / Message *</label>
+        <textarea name="message" rows="4" required class="contact-input" placeholder="Apna sawaal ya message yahan likhein..."></textarea>
+      </div>
+
+      <!-- Honeypot spam protection -->
+      <input type="checkbox" name="botcheck" style="display:none" />
+
+      <button type="submit" class="btn-primary w-full py-3 text-base">
+        <i class="fa-solid fa-paper-plane mr-2"></i> Message Bhejein
+      </button>
+      <div id="form-msg" class="text-center text-sm font-semibold hidden"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="py-10 px-4">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid sm:grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-2 mb-3">
+          <div class="w-9 h-9 rounded-full bg-saffron-500 flex items-center justify-center">
+            <i class="fa-solid fa-graduation-cap text-white"></i>
+          </div>
+          <span class="font-display font-800 text-white text-lg">Indian Career</span>
+        </div>
+        <p class="text-sm leading-relaxed">Govt jobs ki latest updates – UPSC se Forest tak – sab kuch free mein.</p>
+      </div>
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-white font-display font-700 mb-3">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#jobs"           class="hover:text-saffron-400 transition-colors">Latest Vacancies</a></li>
+          <li><a href="#admit"          class="hover:text-saffron-400 transition-colors">Admit Cards</a></li>
+          <li><a href="#results"        class="hover:text-saffron-400 transition-colors">Results</a></li>
+          <li><a href="#official-links" class="hover:text-saffron-400 transition-colors">Official Portals</a></li>
+          <li><a href="#contact"        class="hover:text-saffron-400 transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+      <!-- Official Links -->
+      <div>
+        <h4 class="text-white font-display font-700 mb-3">Official Sites</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://upsc.gov.in"              target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors flex gap-1 items-center"><i class="fa-solid fa-external-link text-xs opacity-50"></i> upsc.gov.in</a></li>
+          <li><a href="https://ssc.gov.in"               target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors flex gap-1 items-center"><i class="fa-solid fa-external-link text-xs opacity-50"></i> ssc.gov.in</a></li>
+          <li><a href="https://www.ibps.in"              target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors flex gap-1 items-center"><i class="fa-solid fa-external-link text-xs opacity-50"></i> ibps.in</a></li>
+          <li><a href="https://slrc.assam.gov.in"        target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors flex gap-1 items-center"><i class="fa-solid fa-external-link text-xs opacity-50"></i> slrc.assam.gov.in (ADRE)</a></li>
+          <li><a href="https://nhm.assam.gov.in"         target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors flex gap-1 items-center"><i class="fa-solid fa-external-link text-xs opacity-50"></i> nhm.assam.gov.in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-display font-700 mb-3">Categories</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#categories" class="hover:text-saffron-400 transition-colors">UPSC / IAS</a></li>
+          <li><a href="#categories" class="hover:text-saffron-400 transition-colors">SSC CGL / GD</a></li>
+          <li><a href="#categories" class="hover:text-saffron-400 transition-colors">Railway / RRB</a></li>
+          <li><a href="#categories" class="hover:text-saffron-400 transition-colors">Bank / IBPS</a></li>
+          <li><a href="#categories" class="hover:text-saffron-400 transition-colors">Army / Police</a></li>
+        </ul>
+      </div>
+      <!-- Contact -->
+      <div>
+        <h4 class="text-white font-display font-700 mb-3">Contact</h4>
+        <ul class="space-y-3 text-sm">
+          <li class="flex gap-2"><i class="fa-solid fa-map-pin text-saffron-400 mt-0.5"></i>No 2 Saragaon, Po: Hanchara, Dist: Chirang</li>
+          <li class="flex gap-2"><i class="fa-solid fa-phone text-saffron-400"></i>
+            <a href="tel:9101959641" class="hover:text-saffron-400 transition-colors">9101959641</a>
+          </li>
+          <li class="flex gap-2"><i class="fa-brands fa-whatsapp text-saffron-400"></i>
+            <a href="https://whatsapp.com/channel/0029Vb97egnBFLgYEO80rx0b" target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors">WhatsApp Channel</a>
+          </li>
+          <li class="flex gap-2"><i class="fa-solid fa-comment-dots text-saffron-400"></i>
+            <a href="https://wa.me/919101959641" target="_blank" rel="noopener" class="hover:text-saffron-400 transition-colors">Direct: 9101959641</a>
+          </li>
+          <li class="flex gap-2"><i class="fa-solid fa-envelope text-saffron-400"></i>
+            <a href="mailto:pm5561847@gmail.com" class="hover:text-saffron-400 transition-colors">pm5561847@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tricolor-bar rounded mb-4"></div>
+    <div class="flex flex-col sm:flex-row items-center justify-between text-xs gap-2">
+      <p>&copy; 2025 Indian Career. All Rights Reserved.</p>
+      <p>Made with <span class="text-red-400">❤</span> for Bharat ke Students</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WhatsApp Floating Button (Channel) ===== -->
+<a href="https://whatsapp.com/channel/0029Vb97egnBFLgYEO80rx0b" target="_blank" rel="noopener"
+   class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg text-white text-2xl hover:bg-green-600 transition-transform hover:scale-110"
+   title="Indian Career WhatsApp Channel Follow Karein">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="indian-career-1.js"></script>
+</body>
+</html>
