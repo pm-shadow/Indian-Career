@@ -1,35 +1,34 @@
 /* ===== Job Data ===== */
 const jobs = [
-  { id:1,  title:'UPSC CSE 2025',              category:'UPSC',    posts:'1200+', date:'15 May 2025',  status:'new',    link:'#' },
-  { id:2,  title:'SSC CGL 2025 Notification',  category:'SSC',     posts:'17000+',date:'10 May 2025',  status:'new',    link:'#' },
-  { id:3,  title:'Railway Group D Bharti',      category:'Railway', posts:'32000+',date:'05 May 2025',  status:'active', link:'#' },
-  { id:4,  title:'Army Agniveer 2025',          category:'Army',    posts:'46000+',date:'01 May 2025',  status:'active', link:'#' },
-  { id:5,  title:'IBPS PO 2025',               category:'Bank',    posts:'5000+', date:'28 Apr 2025',  status:'active', link:'#' },
-  { id:6,  title:'Assam Police Constable 2025', category:'Police',  posts:'2000+', date:'25 Apr 2025',  status:'active', link:'#' },
-  { id:7,  title:'NHM Assam Staff Nurse',       category:'NHM',     posts:'500+',  date:'20 Apr 2025',  status:'active', link:'#' },
-  { id:8,  title:'ADRE Grade III & IV 2025',   category:'ADRE',    posts:'8000+', date:'18 Apr 2025',  status:'active', link:'#' },
-  { id:9,  title:'SSC GD Constable 2025',      category:'SSC GD',  posts:'84000+',date:'15 Apr 2025',  status:'closing',link:'#' },
-  { id:10, title:'Forest Guard Vacancy',        category:'Forest',  posts:'1200+', date:'12 Apr 2025',  status:'active', link:'#' },
-  { id:11, title:'UP Teacher TGT/PGT 2025',    category:'Teacher', posts:'3000+', date:'08 Apr 2025',  status:'active', link:'#' },
-  { id:12, title:'SBI Clerk 2025',             category:'Bank',    posts:'13000+',date:'05 Apr 2025',  status:'closing',link:'#' },
+  { id:1,  title:'RRB Technician (Grade I & III)',      category:'Railway',  posts:'6557',  date:'29 July 2026', status:'new',     link:'https://www.rrbcdg.gov.in' },
+  { id:2,  title:'Bank of India Credit Officer',        category:'Bank',     posts:'779',   date:'20 July 2026', status:'new',     link:'https://www.bankofindia.co.in' },
+  { id:3,  title:'UPSC Scientific Officer & AE',        category:'UPSC',     posts:'538',   date:'03 July 2026', status:'closing', link:'https://upsc.gov.in' },
+  { id:4,  title:'DSSSB TGT & Special Educator',        category:'Teacher',  posts:'1979',  date:'15 July 2026', status:'active',  link:'https://dsssb.delhi.gov.in' },
+  { id:5,  title:'SBI Probationary Officer (PO)',        category:'Bank',     posts:'1500',  date:'08 July 2026', status:'active',  link:'https://bank.sbi/web/careers' },
+  { id:6,  title:'SSC Secretariat Assistant & UDC',     category:'SSC',      posts:'406',   date:'16 July 2026', status:'active',  link:'https://ssc.gov.in' },
+  { id:7,  title:'IIT Guwahati Computer Trainee',       category:'Teacher',  posts:'6',     date:'11 July 2026', status:'new',     link:'https://www.iitg.ac.in' },
+  { id:8,  title:'Assam University Faculty Recruitment', category:'Teacher',  posts:'50+',   date:'10 July 2026', status:'active',  link:'https://www.aus.ac.in' },
+  { id:9,  title:'Punjab & Haryana High Court Clerk',   category:'Police',   posts:'1265',  date:'09 July 2026', status:'active',  link:'https://highcourtchd.gov.in' },
+  { id:10, title:'SSC GD Constable Notification 2026',  category:'SSC GD',   posts:'39000+',date:'Coming Soon',  status:'new',     link:'https://ssc.gov.in' },
+  { id:11, title:'Assam Police Constable Exam Update',  category:'Police',   posts:'2972',  date:'Check Schedule',status:'active', link:'https://slprb.assam.gov.in' },
+  { id:12, title:'Assam Forest Guard Vacancies',        category:'Forest',   posts:'1200+', date:'Coming Soon',  status:'active',  link:'https://forests.assam.gov.in' },
 ];
 
 const admitCards = [
-  { title:'SSC GD Constable Admit Card 2025',  date:'18 May 2025', link:'#' },
-  { title:'ADRE Grade II Admit Card 2025',     date:'15 May 2025', link:'#' },
-  { title:'Railway NTPC CBT-2 Hall Ticket',    date:'12 May 2025', link:'#' },
-  { title:'Army Agniveer Admit Card 2025',     date:'10 May 2025', link:'#' },
-  { title:'IBPS PO Prelims Admit Card',        date:'08 May 2025', link:'#' },
-  { title:'NHM Assam Interview Call Letter',   date:'05 May 2025', link:'#' },
+  { title:'UPTET Admit Card 2026 Out',         date:'30 June 2026', link:'https://upessc.up.gov.in' },
+  { title:'SBI Apprentice Admit Card 2026',     date:'30 June 2026', link:'https://bank.sbi/web/careers' },
+  { title:'UGC-NET June 2026 Hall Ticket',     date:'24 June 2026', link:'https://ugcnet.nta.nic.in' },
+  { title:'ADRE Grade III & IV Admit Card',    date:'July 2026',    link:'https://slrc.assam.gov.in' },
+  { title:'Assam Police Constable PET Card',   date:'Coming Soon',  link:'https://slprb.assam.gov.in' },
 ];
 
 const results = [
-  { title:'UPSC CSE Prelims Result 2025',      date:'20 May 2025', link:'#' },
-  { title:'SSC CHSL Tier-I Result 2025',       date:'17 May 2025', link:'#' },
-  { title:'Army Agniveer GD Result 2025',      date:'14 May 2025', link:'#' },
-  { title:'Railway Group D Result 2025',       date:'11 May 2025', link:'#' },
-  { title:'Assam Police Sub-Inspector Result', date:'08 May 2025', link:'#' },
-  { title:'ADRE Grade III Final Result',       date:'04 May 2025', link:'#' },
+  { title:'UPSC CSE Prelims Result 2026',      date:'June 2026',    link:'https://upsc.gov.in' },
+  { title:'SSC CHSL Tier-I Result 2026',       date:'June 2026',    link:'https://ssc.gov.in' },
+  { title:'Army Agniveer Exam Result 2026',    date:'June 2026',    link:'https://joinindianarmy.nic.in' },
+  { title:'SBI Clerk Final Result 2026',       date:'June 2026',    link:'https://bank.sbi/web/careers' },
+  { title:'Assam Police SI Final Result',      date:'June 2026',    link:'https://slprb.assam.gov.in' },
+  { title:'ADRE Grade III final Merit List',   date:'June 2026',    link:'https://slrc.assam.gov.in' },
 ];
 
 /* ===== Render Jobs ===== */
@@ -56,7 +55,7 @@ function renderJobs(filter='All') {
             <span><i class="fa-regular fa-calendar mr-1 text-saffron-400"></i>${job.date}</span>
           </div>
         </div>
-        <a href="${job.link}" class="flex-shrink-0 btn-primary text-xs py-2 px-3">Apply</a>
+        <a href="${job.link}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 btn-primary text-xs py-2 px-3">Apply</a>
       </div>
     </div>
   `).join('');
@@ -71,7 +70,7 @@ function renderAdmitCards() {
         <p class="font-semibold text-sm leading-snug">${a.title}</p>
         <p class="text-xs text-blue-200 mt-1"><i class="fa-regular fa-calendar mr-1"></i>${a.date}</p>
       </div>
-      <a href="${a.link}" class="flex-shrink-0 text-xs font-bold bg-saffron-400 text-white px-3 py-2 rounded-lg hover:bg-saffron-500 transition-colors">
+      <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-bold bg-saffron-400 text-white px-3 py-2 rounded-lg hover:bg-saffron-500 transition-colors">
         Download
       </a>
     </div>
@@ -87,7 +86,7 @@ function renderResults() {
         <p class="font-semibold text-sm leading-snug">${r.title}</p>
         <p class="text-xs text-green-200 mt-1"><i class="fa-regular fa-calendar mr-1"></i>${r.date}</p>
       </div>
-      <a href="${r.link}" class="flex-shrink-0 text-xs font-bold bg-white text-green-800 px-3 py-2 rounded-lg hover:bg-gray-100 transition-colors">
+      <a href="${r.link}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-bold bg-white text-green-800 px-3 py-2 rounded-lg hover:bg-gray-100 transition-colors">
         Check
       </a>
     </div>
