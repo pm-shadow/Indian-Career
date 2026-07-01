@@ -32,11 +32,11 @@ const results = [
 ];
 
 /* ===== Render Jobs ===== */
-function renderJobs(filter='All') {
+function renderJobs(filter='All', customJobs=null) {
   const container = document.getElementById('jobs-container');
-  const filtered  = filter === 'All' ? jobs : jobs.filter(j =>
+  const filtered  = customJobs ? customJobs : (filter === 'All' ? jobs : jobs.filter(j =>
     j.category.toLowerCase().includes(filter.toLowerCase())
-  );
+  ));
   container.innerHTML = filtered.map(job => `
     <div class="job-card p-5 fade-in visible">
       <div class="flex items-start justify-between gap-3">
@@ -121,7 +121,7 @@ function searchJobs() {
       "<strong>${q}</strong>" ke liye koi result nahi mila.
     </div>`;
   } else {
-    renderJobs(q.toUpperCase());
+    renderJobs(null, filtered);
   }
   document.getElementById('jobs').scrollIntoView({ behavior:'smooth', block:'start' });
 }
