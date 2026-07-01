@@ -70,7 +70,7 @@ function renderAdmitCards() {
         <p class="font-semibold text-sm leading-snug">${a.title}</p>
         <p class="text-xs text-blue-200 mt-1"><i class="fa-regular fa-calendar mr-1"></i>${a.date}</p>
       </div>
-      <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-bold bg-saffron-400 text-white px-3 py-2 rounded-lg hover:bg-saffron-500 transition-colors">
+      <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-bold bg-green-500 text-white px-3 py-2 rounded-lg hover:bg-green-600 transition-colors">
         Download
       </a>
     </div>
